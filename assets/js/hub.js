@@ -3,12 +3,12 @@
 var EMAIL = "shawonhasnatofficials@gmail.com";
 var UI = {
   bn: { name: "শাওন হাসনাত বাবু", other: "English", main: "মূল সাইট", contact: "যোগাযোগ", rights: "সর্বস্বত্ব সংরক্ষিত",
-        home: "হোম", backC: "← Study Abroad Guide", offRes: "অফিশিয়াল রিসোর্স", moreC: "আরও দেশ ধাপে ধাপে যোগ হবে। প্রতিটি দেশের তথ্য অফিশিয়াল সোর্স দেখে যাচাই করে তবেই যোগ হয়।", back: "← Opportunity Hub", kicker: "Opportunity Hub",
+        home: "হোম", save: "☆ সেভ", saved: "★ সেভড", savedT: "সেভ করা", savedH: "সেভ করা রিসোর্স", savedS: "যেগুলো সেভ করেছেন, শেষ তারিখ অনুযায়ী সাজানো। এগুলো শুধু এই ব্রাউজারে থাকে।", noSaved: "এখনো কিছু সেভ করা হয়নি। যেকোনো কার্ডের ☆ সেভ বাটনে চাপুন।", findIn: "এই সেকশনে খুঁজুন…", fCountry: "দেশ", fLevel: "স্তর", fFund: "ফান্ডিং", noMatch: "ফিল্টারের সাথে মিলছে না। ফিল্টার বদলে দেখুন।", backC: "← Study Abroad Guide", offRes: "অফিশিয়াল রিসোর্স", moreC: "আরও দেশ ধাপে ধাপে যোগ হবে। প্রতিটি দেশের তথ্য অফিশিয়াল সোর্স দেখে যাচাই করে তবেই যোগ হয়।", back: "← Opportunity Hub", kicker: "Opportunity Hub",
         slogan: "সুযোগ আবিষ্কার করো। দক্ষতা বাড়াও। ভবিষ্যৎ গড়ো।",
         intro: "স্কলারশিপ, বিদেশে পড়াশোনা, প্রতিযোগিতা, ফ্রি কোর্স, গবেষণা ও দক্ষতা উন্নয়নের সুযোগ এক জায়গায়। বিনামূল্যের এই প্ল্যাটফর্ম বিশেষভাবে বাংলাদেশের শিক্ষার্থীদের জন্য।",
         ph: "স্কলারশিপ, কোর্স, প্রতিযোগিতা, গাইড খুঁজুন…", sr: "সার্চের ফলাফল", none: "কিছু পাওয়া যায়নি। অন্য শব্দে খুঁজে দেখুন।",
         feat: "Featured Opportunities", featS: "বাছাই করা সুযোগ", dead: "Upcoming Deadlines", deadS: "আসন্ন শেষ তারিখ",
-        cats: "Main Category Grid", catsS: "সব বিভাগ এক নজরে", guides: "Featured Student Guides", guidesS: "শিক্ষার্থীদের জন্য ব্যবহারিক গাইড",
+        cats: "সব বিভাগ", catsS: "সব বিভাগ এক নজরে", guides: "Featured Student Guides", guidesS: "শিক্ষার্থীদের জন্য ব্যবহারিক গাইড",
         learn: "Free Learning Resources", learnS: "বিনামূল্যে শেখার সুযোগ", recent: "Recently Added Resources", recentS: "সম্প্রতি যোগ হয়েছে",
         cal: "Opportunity Calendar", calS: "তারিখ অনুযায়ী সুযোগ", sug: "Suggest a Resource", sugS: "নতুন কোনো রিসোর্স জানা থাকলে আমাদের জানান।",
         emptyItems: "এই অংশে এখনো কিছু যোগ হয়নি। যাচাই করা তথ্য পেলেই এখানে আসবে।",
@@ -22,7 +22,7 @@ var UI = {
         types: ["Scholarship", "Competition", "Free course", "Educational website", "Student guide", "Event / program", "Other"],
         policy: "এখানের তথ্য অফিশিয়াল সোর্স দেখে যাচাই করা। আবেদনের আগে অবশ্যই অফিশিয়াল সাইটে শেষ তারিখ ও শর্ত মিলিয়ে নিন। এটি ভর্তি, বৃত্তি বা ভিসার কোনো নিশ্চয়তা দেয় না।" },
   en: { name: "Shawon Hasnat Babu", other: "বাংলা", main: "Main site", contact: "Contact", rights: "All rights reserved",
-        home: "Home", backC: "← Study Abroad Guide", offRes: "Official resources", moreC: "More countries will be added step by step, each only after checking official sources.", back: "← Opportunity Hub", kicker: "Opportunity Hub",
+        home: "Home", save: "☆ Save", saved: "★ Saved", savedT: "Saved", savedH: "Saved resources", savedS: "Things you saved, sorted by deadline. They are stored only in this browser.", noSaved: "Nothing saved yet. Tap ☆ Save on any card.", findIn: "Search this section…", fCountry: "Country", fLevel: "Level", fFund: "Funding", noMatch: "Nothing matches these filters. Try changing them.", backC: "← Study Abroad Guide", offRes: "Official resources", moreC: "More countries will be added step by step, each only after checking official sources.", back: "← Opportunity Hub", kicker: "Opportunity Hub",
         slogan: "Discover opportunities. Build skills. Shape your future.",
         intro: "Scholarships, studying abroad, competitions, free courses, research and skill development in one place. A free platform made especially for students in Bangladesh.",
         ph: "Search scholarships, courses, competitions, guides…", sr: "Search results", none: "Nothing found. Try different words.",
@@ -68,6 +68,9 @@ $("site-header").innerHTML = '<div class="w"><div class="bar"><a class="brand" h
 $("site-footer").innerHTML = '<div class="w"><b class="sx" id="fn"></b><br><span id="fc"></span>: <a href="mailto:' + EMAIL + '">' + EMAIL + '</a><br><a href="/" id="fm"></a> · <span id="fr"></span><p class="hb-note" id="fp"></p></div>';
 var homePill = el("button", ""); homePill.type = "button"; homePill.id = "pill-home"; homePill.onclick = function () { location.hash = ""; };
 $("pills").appendChild(homePill);
+var savedPill = el("button", ""); savedPill.type = "button"; savedPill.id = "pill-saved"; savedPill.onclick = function () { location.hash = "saved"; };
+$("pills").appendChild(savedPill);
+function updateSavedPill() { savedPill.textContent = "⭐ " + UI[lang].savedT + (saved.length ? " (" + saved.length + ")" : ""); }
 SEC.forEach(function (s) {
   var b = el("button", ""); b.type = "button"; b.id = "pill-" + s.id;
   b.onclick = function () { location.hash = "s/" + s.id; };
@@ -95,6 +98,20 @@ function btn(label, href, pri, ext) {
   if (ext) { a.target = "_blank"; a.rel = "noopener"; }
   return a;
 }
+var saved = [];
+try { saved = JSON.parse(store("hubSaved") || "[]"); if (!Array.isArray(saved)) saved = []; } catch (e) { saved = []; }
+function skey(i) { return i.s + "|" + (i.url || (i.t && i.t.en) || ""); }
+function isSaved(i) { return saved.indexOf(skey(i)) > -1; }
+function toggleSaved(i) {
+  var k = skey(i), n = saved.indexOf(k);
+  if (n > -1) saved.splice(n, 1); else saved.push(k);
+  store("hubSaved", JSON.stringify(saved)); updateSavedPill();
+}
+function savedItems() {
+  return ITEMS.filter(isSaved).sort(function (a, b) {
+    var x = a.deadline || "9999", y = b.deadline || "9999"; return x < y ? -1 : x > y ? 1 : 0;
+  });
+}
 function itemCard(i) {
   var d = UI[lang], c = el("article", "hb-item");
   c.appendChild(el("h3", "", tr(i.t)));
@@ -111,7 +128,15 @@ function itemCard(i) {
     c.appendChild(el("p", "hb-dl", d.dl + ": " + fmtDate(i.deadline) + (n >= 0 ? " · " + d.daysLeft(n) : "")));
   }
   if (i.verified) c.appendChild(el("p", "hb-ver", d.verified + ": " + fmtDate(i.verified)));
-  if (i.url) { var a = el("div", "hb-actions"); a.appendChild(btn(d.official, i.url, true, true)); c.appendChild(a); }
+  var a = el("div", "hb-actions");
+  if (i.url) a.appendChild(btn(d.official, i.url, true, true));
+  var sv = el("button", "hb-btn", isSaved(i) ? d.saved : d.save); sv.type = "button";
+  sv.setAttribute("aria-pressed", isSaved(i) ? "true" : "false");
+  sv.onclick = function () {
+    toggleSaved(i); sv.textContent = isSaved(i) ? d.saved : d.save; sv.setAttribute("aria-pressed", isSaved(i) ? "true" : "false");
+    if (/^#?\/?saved/.test(location.hash)) render();
+  };
+  a.appendChild(sv); c.appendChild(a);
   return c;
 }
 function listOf(arr) { var w = el("div", "hb-list"); arr.forEach(function (i) { w.appendChild(itemCard(i)); }); return w; }
@@ -282,43 +307,81 @@ function countriesPage(s) {
   page.appendChild(el("p", "hb-note", d.moreC));
   return page;
 }
+function savedPage() {
+  var d = UI[lang], page = el("div", "hb-page"), arr = savedItems();
+  var back = el("a", "hb-back", d.back); back.href = "#"; page.appendChild(back);
+  page.appendChild(el("h1", "", "⭐ " + d.savedH)); page.appendChild(el("p", "hb-lead", d.savedS));
+  page.appendChild(arr.length ? listOf(arr) : empty(d.noSaved));
+  return page;
+}
+var FKEYS = [["Country", "fCountry"], ["Level", "fLevel"], ["Funding", "fFund"]];
+function metaVal(i, key) {
+  var m = i.meta || [];
+  for (var n = 0; n < m.length; n++) if (m[n].k && m[n].k.en === key) return tr(m[n].v);
+  return null;
+}
 function sectionPage(s) {
   if (s.id === "countries" && CTRY.length) return countriesPage(s);
-  var d = UI[lang], page = el("div", "hb-page"), items = secItems(s.id), cur = null;
+  var d = UI[lang], page = el("div", "hb-page"), items = secItems(s.id), cur = null, q = "", sel = {};
   var back = el("a", "hb-back", d.back); back.href = "#"; page.appendChild(back);
   page.appendChild(el("h1", "", s.e + " " + tr(s.t))); page.appendChild(el("p", "hb-lead", tr(s.d)));
-  var body = el("div");
-  function draw() {
-    body.textContent = "";
-    if (!items.length) {
-      body.appendChild(empty(d.soonText));
-      if (s.plan) {
-        body.appendChild(el("h2", "", d.plannedGuides));
-        var ol = el("ol", "hb-plan"); s.plan.forEach(function (p) { ol.appendChild(el("li", "", tr(p))); }); body.appendChild(ol);
-      } else if (s.cats) {
-        body.appendChild(el("h2", "", d.planned));
-        var ul = el("ul", "hb-chips"); s.cats.forEach(function (c) { ul.appendChild(el("li", "hb-chip", tr(c))); }); body.appendChild(ul);
-      }
-      return;
+  if (!items.length) {
+    page.appendChild(empty(d.soonText));
+    if (s.plan) {
+      page.appendChild(el("h2", "", d.plannedGuides));
+      var ol = el("ol", "hb-plan"); s.plan.forEach(function (p) { ol.appendChild(el("li", "", tr(p))); }); page.appendChild(ol);
+    } else if (s.cats) {
+      page.appendChild(el("h2", "", d.planned));
+      var ul = el("ul", "hb-chips"); s.cats.forEach(function (c) { ul.appendChild(el("li", "hb-chip", tr(c))); }); page.appendChild(ul);
     }
-    var names = []; items.forEach(function (i) { var c = tr(i.cat); if (c && names.indexOf(c) < 0) names.push(c); });
-    if (names.length) {
-      var chips = el("div", "hb-chips");
-      [null].concat(names).forEach(function (n) {
-        var b = el("button", "hb-chip" + (cur === n ? " on" : ""), n === null ? d.all : n); b.type = "button";
-        b.onclick = function () { cur = n; draw(); }; chips.appendChild(b);
-      });
-      body.appendChild(chips);
-    }
-    body.appendChild(listOf(items.filter(function (i) { return cur === null || tr(i.cat) === cur; })));
+    return page;
   }
-  draw(); page.appendChild(body);
+  var list = el("div");
+  function match(i) {
+    if (cur !== null && tr(i.cat) !== cur) return false;
+    if (q) {
+      var hay = (both(i.t) + " " + both(i.d) + " " + (i.tags || []).join(" ") + " " + both(i.cat) + " " + (i.meta || []).map(function (m) { return both(m.v); }).join(" ")).toLowerCase();
+      if (hay.indexOf(q) < 0) return false;
+    }
+    for (var k in sel) if (sel[k] && metaVal(i, k) !== sel[k]) return false;
+    return true;
+  }
+  function drawList() {
+    list.textContent = "";
+    var r = items.filter(match);
+    list.appendChild(r.length ? listOf(r) : empty(d.noMatch));
+  }
+  var inp = el("input"); inp.type = "search"; inp.placeholder = d.findIn; inp.setAttribute("aria-label", d.findIn);
+  var sb = el("div", "hb-search hb-find"); sb.appendChild(inp); page.appendChild(sb);
+  inp.addEventListener("input", function () { q = inp.value.trim().toLowerCase(); drawList(); });
+  var names = []; items.forEach(function (i) { var c = tr(i.cat); if (c && names.indexOf(c) < 0) names.push(c); });
+  if (names.length > 1) {
+    var chips = el("div", "hb-chips"), btns = [];
+    [null].concat(names).forEach(function (n) {
+      var b = el("button", "hb-chip" + (n === null ? " on" : ""), n === null ? d.all : n); b.type = "button"; btns.push([b, n]);
+      b.onclick = function () { cur = n; btns.forEach(function (x) { x[0].className = "hb-chip" + (x[1] === cur ? " on" : ""); x[0].setAttribute("aria-pressed", x[1] === cur ? "true" : "false"); }); drawList(); };
+      chips.appendChild(b);
+    });
+    page.appendChild(chips);
+  }
+  var facets = el("div", "hb-facets");
+  FKEYS.forEach(function (f) {
+    var vals = []; items.forEach(function (i) { var v = metaVal(i, f[0]); if (v && vals.indexOf(v) < 0) vals.push(v); });
+    if (vals.length < 2) return;
+    var lab = el("label", "", d[f[1]]), sl = el("select"), o0 = el("option", "", d.all); o0.value = ""; sl.appendChild(o0);
+    vals.forEach(function (v) { var o = el("option", "", v); o.value = v; sl.appendChild(o); });
+    sl.onchange = function () { sel[f[0]] = sl.value; drawList(); };
+    lab.appendChild(sl); facets.appendChild(lab);
+  });
+  if (facets.children.length) page.appendChild(facets);
+  drawList(); page.appendChild(list);
   return page;
 }
 
 /* ---------- রাউটার ---------- */
 function route() {
   var h = (location.hash || "").replace(/^#\/?/, "").split("/");
+  if (h[0] === "saved") return { kind: "v" };
   if (h[0] === "country" && ctryById(h[1])) return { kind: "c", c: ctryById(h[1]) };
   if (h[0] === "s" && secById(h[1])) return { kind: "s", s: secById(h[1]) };
   return { kind: "home" };
@@ -326,14 +389,14 @@ function route() {
 function render() {
   var d = UI[lang], r = route(), v = $("view");
   document.documentElement.lang = lang;
-  document.title = (r.kind === "s" ? tr(r.s.t) : r.kind === "c" ? tr(r.c.t) : "Opportunity Hub") + " | " + d.name;
+  document.title = (r.kind === "v" ? d.savedH : r.kind === "s" ? tr(r.s.t) : r.kind === "c" ? tr(r.c.t) : "Opportunity Hub") + " | " + d.name;
   $("hbn").textContent = d.name; $("lang").textContent = d.other;
   $("fn").textContent = d.name; $("fc").textContent = d.contact; $("fm").textContent = d.main; $("fp").textContent = d.policy;
   $("fr").textContent = "© " + new Date().getFullYear() + " " + d.name + ". " + d.rights + ".";
-  homePill.textContent = "🏠 " + d.home; homePill.className = r.kind === "home" ? "hb-on" : "";
+  updateSavedPill(); savedPill.className = r.kind === "v" ? "hb-on" : ""; homePill.textContent = "🏠 " + d.home; homePill.className = r.kind === "home" ? "hb-on" : "";
   SEC.forEach(function (s) { var p = $("pill-" + s.id); p.textContent = s.e + " " + tr(s.t); p.className = (r.kind === "s" && r.s.id === s.id) || (r.kind === "c" && s.id === "countries") ? "hb-on" : ""; });
   v.textContent = "";
-  v.appendChild(r.kind === "c" ? countryPage(r.c) : r.kind === "s" ? sectionPage(r.s) : home());
+  v.appendChild(r.kind === "v" ? savedPage() : r.kind === "c" ? countryPage(r.c) : r.kind === "s" ? sectionPage(r.s) : home());
 }
 window.addEventListener("hashchange", function () { render(); window.scrollTo(0, 0); });
 render();
