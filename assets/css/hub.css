@@ -113,3 +113,12 @@ button.hb-chip.on { color: #fff; background: var(--ac); border-color: transparen
 .hb-acc p { margin: 0 0 10px; line-height: 1.7; font-size: .94em; opacity: .9; }
 .hb-accx { padding: 4px 0 14px; }
 .hb-sub2 { margin: 22px 0 10px; font-size: 1.1em; }
+
+/* ---------- ফিল্টার, সেভ ---------- */
+.hb-find { margin: 0 0 12px; }
+.hb-facets { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 16px; }
+.hb-facets label { display: grid; gap: 4px; font-size: .84em; font-weight: 600; min-width: 140px; flex: 1 1 140px; }
+.hb-facets select { font: inherit; font-weight: 400; color: inherit; padding: 9px 10px; border-radius: 12px; box-sizing: border-box; width: 100%;
+  border: 1px solid color-mix(in srgb, currentColor 22%, transparent); background: color-mix(in srgb, currentColor 5%, transparent); }
+.hb-facets option { color: #111; background: #fff; }
+.hb-btn:focus-visible, .hb-chip:focus-visible, .hb-cat:focus-visible, .hb-acc summary:focus-visible { outline: 2px solid var(--ac); outline-offset: 2px; }
